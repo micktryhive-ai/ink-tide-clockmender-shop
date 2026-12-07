@@ -5,14 +5,47 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>INK &amp; TIDE: The Clockmender's Shop</title>
 <style>
-  html, body { margin: 0; height: 100%; overflow: hidden; background: #0d1526; }
-  #game { position: fixed; inset: 0; margin: auto; width: min(100vw, 266.67vh); height: min(100vh, 37.5vw); display: block; cursor: none; touch-action: none; background: #0d1526; }
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #2B2350; }
+  #game { position: fixed; inset: 0; margin: auto; width: min(100vw, 160vh); height: min(100vh, 62.5vw); display: block; cursor: none; touch-action: none; background: #F3EAD3; }
   #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 </style>
 </head>
 <body>
-<canvas id="game" width="1280" height="480" aria-label="INK and TIDE: The Clockmender's Shop. A point and click adventure. Click to walk, right-click to look."></canvas>
+<canvas id="game" width="1280" height="800" aria-label="INK and TIDE: The Clockmender's Shop. A point and click adventure. Click to walk, right-click to look."></canvas>
 <p id="status" role="status" aria-live="polite"></p>
-<script type="module" src="./src/main.js"></script>
+<script src="./src/rng.js"></script>
+<script src="./src/game-state.js"></script>
+<script src="./src/time-system.js"></script>
+<script src="./src/story-tracker.js"></script>
+<script src="./src/painting/brush-texture.js"></script>
+<script src="./src/painting/lighting.js"></script>
+<script src="./src/painting/water-renderer.js"></script>
+<script src="./src/painting/color-grade.js"></script>
+<script src="./src/characters/pip-sprite.js"></script>
+<script src="./src/characters/kuku-npc.js"></script>
+<script src="./src/characters/tamsin-npc.js"></script>
+<script src="./src/npc-memory.js"></script>
+<script src="./src/npc-routines.js"></script>
+<script src="./src/hotspots.js"></script>
+<script src="./src/walk-controller.js"></script>
+<script src="./src/speech-bubble.js"></script>
+<script src="./src/verb-line.js"></script>
+<script src="./src/inventory-strip.js"></script>
+<script src="./src/item-icons.js"></script>
+<script src="./src/item-states.js"></script>
+<script src="./src/cursor-manager.js"></script>
+<script src="./src/puzzle-rules.js"></script>
+<script src="./src/puzzles/cog-train.js"></script>
+<script src="./src/puzzles/bell-code.js"></script>
+<script src="./src/puzzles/hour-dial.js"></script>
+<script src="./src/notebook.js"></script>
+<script src="./src/hint-system.js"></script>
+<script src="./src/endings.js"></script>
+<script src="./src/sound-engine.js"></script>
+<script src="./src/scenes/shop-scene.js"></script>
+<script src="./src/scenes/square-scene.js"></script>
+<script src="./src/scenes/tower-scene.js"></script>
+<script src="./src/scene-manager.js"></script>
+<script src="./src/main.js"></script>
 </body>
 </html>
